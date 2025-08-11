@@ -1,0 +1,30 @@
+{
+  "default": {
+    "required_documents": [
+      {
+        "name": "Memorandum of Association",
+        "keywords": ["memorandum of association", "memorandum", "moa"]
+      },
+      {
+        "name": "Articles of Association",
+        "keywords": ["articles of association", "articles"]
+      },
+      {
+        "name": "Certificate of Incorporation",
+        "keywords": ["certificate of incorporation", "incorporation certificate"]
+      }
+    ]
+  },
+  "company_incorporation": {
+    "required_documents": [
+      {
+        "name": "Shareholder Details",
+        "keywords": ["shareholder", "shares", "share capital"]
+      },
+      {
+        "name": "Registered Office Proof",
+        "keywords": ["registered office", "registered address"]
+      }
+    ]
+  }
+}
